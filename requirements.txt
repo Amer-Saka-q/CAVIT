@@ -1,0 +1,11 @@
+# Base requirements (PDF reading + OCR pipeline)
+# Install inside a virtual environment:
+#   python3 -m venv .venv
+#   source .venv/bin/activate   # Windows: .\.venv\Scripts\activate
+#   python -m pip install -r requirements.txt
+#
+# System packages are also required for OCR (install separately):
+#   - tesseract-ocr + language data (ara, eng)
+#   - ocrmypdf (recommended)
+
+pymupdf>=1.23

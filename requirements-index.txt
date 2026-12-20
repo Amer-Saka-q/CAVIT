@@ -1,0 +1,10 @@
+# Optional: build/search the local FAISS vector index
+# Install after requirements.txt, inside the same venv:
+#   python -m pip install -r requirements-index.txt
+#
+# First run of build_index.py downloads the embedding model:
+#   intfloat/multilingual-e5-small
+
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+numpy>=1.26

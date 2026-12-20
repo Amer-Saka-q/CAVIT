@@ -1,0 +1,11 @@
+doc_id,source,file_path,title,doc_type,date,department,status,access_role,language
+DOC-001,DIWAN,sample_text.pdf,Procurement Procedure,procedure,2026-03-01,Administration,approved,staff,en
+DOC-002,SHARED_FOLDER,mixed_text_and_scanned.pdf,Mixed Correspondence and Training Report,correspondence,2026-02-15,Training Unit,draft,staff,en
+DOC-003,DIWAN,sample_data/diwan_001_procurement_procedure_en.pdf,Procurement Procedure v2,procedure,2026-03-01,Administration,approved,staff,en
+DOC-004,DIWAN,sample_data/diwan_002_partner_agreement_ar.pdf,Partner X Agreement Summary,agreement,2026-02-10,Institutional Relations,approved,staff,ar
+DOC-005,DIWAN,sample_data/diwan_003_procurement_procedure_v1_en.pdf,Procurement Procedure v1,procedure,2025-01-15,Administration,superseded,staff,en
+DOC-006,SHARED_FOLDER,sample_data/shared_001_training_report_ar_scanned.pdf,Training Program Report,report,2026-02-20,Training Unit,draft,staff,ar
+DOC-007,DIWAN,sample_data/diwan_004_followup_correspondence_en.pdf,Partner X Schedule Follow-up,correspondence,2026-02-25,Institutional Relations,pending_followup,staff,en
+DOC-008,SHARED_FOLDER,sample_data/shared_002_leave_policy_ar.pdf,Leave Policy,policy,2025-06-01,HR,approved,staff,ar
+DOC-009,SHARED_FOLDER,sample_data/shared_003_scanned_invoice_note_en_scanned.pdf,Scanned Invoice Note,note,2026-03-10,Finance,draft,staff,en
+DOC-010,DIWAN,sample_data/diwan_005_hr_confidential_en.pdf,HR Disciplinary Case Summary,hr_case,2026-03-12,HR,approved,hr_manager,en
